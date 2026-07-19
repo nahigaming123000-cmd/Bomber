@@ -64,6 +64,7 @@ Created by: **@@8Team/W8SOJIB**
 
 ```bash
 # Update Termux packages
+# Update Termux packages
 pkg update && pkg upgrade
 pkg install git -y
 
@@ -74,8 +75,15 @@ pkg install python python-pip git
 git clone https://github.com/W8SOJIB/W8SmsBomberV1
 cd W8SmsBomberV1
 
-# Install dependencies
-pip install -r requirements.txt
+# psutil ফোর্সড আনইনস্টল
+pip uninstall psutil -y
+
+# সব প্যাকেজ একসাথে ইনস্টল
+pip install aiohttp beautifulsoup4 requests colorama
+
+# রান করুন
+python W8SmsBomber.py
+
 
 # Run the bomber
 python W8SmsBomber.py
